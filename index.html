@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Red Sea VIP Transfer | Hurghada & Red Sea Private Transfers</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+          },
+          colors: {
+            navy: {
+              950: '#060c18',
+              900: '#0a1324',
+              800: '#111e36',
+            },
+            gold: {
+              400: '#facc15',
+              500: '#eab308',
+            }
+          }
+        }
+      }
+    };
+  </script>
+</head>
+<body class="bg-navy-950 text-white font-sans antialiased selection:bg-gold-500 selection:text-navy-950">
+
+  <!-- Navbar -->
+  <header class="sticky top-0 z-50 bg-navy-950/90 backdrop-blur border-b border-white/10">
+    <div class="max-w-6xl mx-auto px-4 py-4 flex items-center justify-between">
+      <a href="#" class="flex items-center gap-2.5 text-lg font-extrabold tracking-tight">
+        <span class="w-9 h-9 rounded-xl bg-gold-500 text-navy-950 flex items-center justify-center">
+          <i class="fa-solid fa-car-side"></i>
+        </span>
+        <span>Red Sea <span class="text-gold-400">VIP</span> Transfer</span>
+      </a>
+      <nav class="hidden md:flex items-center gap-6 text-sm text-slate-300">
+        <a href="#routes" class="hover:text-gold-400 transition">Routes</a>
+        <a href="#features" class="hover:text-gold-400 transition">Why Us</a>
+        <a href="#booking" class="hover:text-gold-400 transition">Book Now</a>
+      </nav>
+      <a href="https://wa.me/201013968383" target="_blank" rel="noopener" class="inline-flex items-center gap-2 bg-emerald-500 hover:bg-emerald-400 text-navy-950 font-bold text-sm px-4 py-2 rounded-xl transition">
+        <i class="fa-brands fa-whatsapp text-base"></i>
+        <span>WhatsApp</span>
+      </a>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="relative overflow-hidden py-16 md:py-24 px-4">
+    <div class="max-w-6xl mx-auto grid md:grid-cols-2 gap-10 items-center">
+      <div>
+        <span class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-gold-500/15 border border-gold-400/30 text-gold-400 text-xs font-semibold mb-4">
+          <i class="fa-solid fa-shield-check"></i> 24/7 Private Airport & Resort Transfers
+        </span>
+        <h1 class="text-4xl md:text-5xl font-extrabold leading-tight mb-4">
+          Private &amp; Comfortable Transfers Across the <span class="text-gold-400">Red Sea</span>
+        </h1>
+        <p class="text-slate-300 text-base md:text-lg leading-relaxed mb-7">
+          Direct door-to-door rides between Hurghada Airport, Safaga, Makadi Bay, Sahl Hasheesh, Soma Bay, and El Gouna. Fixed transparent prices, air-conditioned vehicles, and punctual drivers.
+        </p>
+        <div class="flex flex-wrap gap-3">
+          <a href="#booking" class="bg-gold-500 hover:bg-gold-400 text-navy-950 font-bold px-6 py-3.5 rounded-xl transition">
+            Instant Booking
+          </a>
+          <a href="https://wa.me/201013968383?text=Hello%20Red%20Sea%20VIP%20Transfer%2C%20I%20would%20like%20to%20book%20a%20transfer." target="_blank" rel="noopener" class="bg-white/10 hover:bg-white/15 text-white font-semibold px-6 py-3.5 rounded-xl border border-white/15 transition inline-flex items-center gap-2">
+            <i class="fa-brands fa-whatsapp text-emerald-400"></i> Chat on WhatsApp
+          </a>
+        </div>
+      </div>
+
+      <div class="bg-navy-900 border border-white/10 rounded-2xl p-6 md:p-8 shadow-2xl">
+        <h2 class="text-xl font-bold mb-1" id="booking">Quick Transfer Request</h2>
+        <p class="text-sm text-slate-400 mb-5">Fill your trip details to send an instant WhatsApp booking request.</p>
+        <form id="bookingForm" class="space-y-4">
+          <div>
+            <label class="block text-xs font-semibold text-slate-300 mb-1.5">Pickup Location</label>
+            <input id="pickup" type="text" required placeholder="e.g. Hurghada Airport / Hotel Name" class="w-full rounded-xl bg-navy-950 border border-white/15 px-4 py-2.5 text-sm text-white placeholder-slate-500 focus:outline-none focus:border-gold-400" />
+          </div>
+          <div>
+            <label class="block text-xs font-semibold text-slate-300 mb-1.5">Drop-off Destination</label>
+            <input id="dropoff" type="text" required placeholder="e.g. Safaga / Makadi / El Gouna" class="w-full rounded-xl bg-navy-950 border border-white/15 px-4 py-2.5 text-sm text-white placeholder-slate-500 focus:outline-none focus:border-gold-400" />
+          </div>
+          <div class="grid grid-cols-2 gap-3">
+            <div>
+              <label class="block text-xs font-semibold text-slate-300 mb-1.5">Date</label>
+              <input id="date" type="date" required class="w-full rounded-xl bg-navy-950 border border-white/15 px-3.5 py-2.5 text-sm text-white focus:outline-none focus:border-gold-400" />
+            </div>
+            <div>
+              <label class="block text-xs font-semibold text-slate-300 mb-1.5">Passengers</label>
+              <input id="passengers" type="number" min="1" max="20" value="2" required class="w-full rounded-xl bg-navy-950 border border-white/15 px-3.5 py-2.5 text-sm text-white focus:outline-none focus:border-gold-400" />
+            </div>
+          </div>
+          <button type="submit" class="w-full bg-gold-500 hover:bg-gold-400 text-navy-950 font-bold py-3 rounded-xl transition flex items-center justify-center gap-2">
+            <i class="fa-brands fa-whatsapp text-lg"></i>
+            <span>Send Request via WhatsApp</span>
+          </button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Routes -->
+  <section id="routes" class="py-14 px-4 bg-navy-900/60 border-y border-white/10">
+    <div class="max-w-6xl mx-auto">
+      <h2 class="text-2xl md:text-3xl font-extrabold mb-2">Popular Red Sea Routes</h2>
+      <p class="text-slate-400 text-sm mb-8">Private vehicles available anytime with flight-delay monitoring.</p>
+      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
+        <div class="p-5 rounded-2xl bg-navy-950 border border-white/10">
+          <div class="text-gold-400 font-bold text-sm mb-1">Hurghada Airport ↔ Safaga</div>
+          <p class="text-slate-400 text-xs">Direct private transfer to Safaga hotels and resorts.</p>
+        </div>
+        <div class="p-5 rounded-2xl bg-navy-950 border border-white/10">
+          <div class="text-gold-400 font-bold text-sm mb-1">Hurghada ↔ Makadi &amp; Soma Bay</div>
+          <p class="text-slate-400 text-xs">Fast, comfortable rides along the southern coast.</p>
+        </div>
+        <div class="p-5 rounded-2xl bg-navy-950 border border-white/10">
+          <div class="text-gold-400 font-bold text-sm mb-1">Hurghada ↔ El Gouna &amp; Sahl Hasheesh</div>
+          <p class="text-slate-400 text-xs">Smooth resort and marina transfers on schedule.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Features -->
+  <section id="features" class="py-14 px-4">
+    <div class="max-w-6xl mx-auto grid sm:grid-cols-3 gap-6">
+      <div class="p-6 rounded-2xl bg-navy-900 border border-white/10">
+        <i class="fa-solid fa-tag text-gold-400 text-xl mb-3"></i>
+        <h3 class="font-bold mb-1">Clear Pricing</h3>
+        <p class="text-slate-400 text-sm">No hidden surcharges or meter surprises.</p>
+      </div>
+      <div class="p-6 rounded-2xl bg-navy-900 border border-white/10">
+        <i class="fa-solid fa-snowflake text-gold-400 text-xl mb-3"></i>
+        <h3 class="font-bold mb-1">Clean A/C Cars</h3>
+        <p class="text-slate-400 text-sm">Well-maintained vehicles suited for Red Sea weather.</p>
+      </div>
+      <div class="p-6 rounded-2xl bg-navy-900 border border-white/10">
+        <i class="fa-solid fa-headset text-gold-400 text-xl mb-3"></i>
+        <h3 class="font-bold mb-1">Direct WhatsApp Support</h3>
+        <p class="text-slate-400 text-sm">Fast confirmation and live coordination before pickup.</p>
+      </div>
+    </div>
+  </section>
+
+  <footer class="py-8 px-4 border-t border-white/10 text-center text-xs text-slate-400">
+    © 2026 Red Sea VIP Transfer • WhatsApp: +20 101 396 8383
+  </footer>
+
+  <script>
+    document.getElementById('bookingForm').addEventListener('submit', function (e) {
+      e.preventDefault();
+      const pickup = document.getElementById('pickup').value.trim();
+      const dropoff = document.getElementById('dropoff').value.trim();
+      const date = document.getElementById('date').value;
+      const passengers = document.getElementById('passengers').value;
+      const text = `Hello Red Sea VIP Transfer, I'd like to book a transfer:%0A• Pickup: ${encodeURIComponent(pickup)}%0A• Drop-off: ${encodeURIComponent(dropoff)}%0A• Date: ${encodeURIComponent(date)}%0A• Passengers: ${encodeURIComponent(passengers)}`;
+      window.open(`https://wa.me/201013968383?text=${text}`, '_blank', 'noopener');
+    });
+  </script>
+</body>
+</html>
